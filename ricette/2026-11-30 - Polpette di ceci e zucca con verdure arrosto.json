@@ -1,0 +1,447 @@
+{
+  "schema": 1,
+  "titolo": "Polpette di ceci e zucca con verdure arrosto",
+  "file_md": "2026-11-30 - Polpette di ceci e zucca con verdure arrosto.md",
+  "data_aggiunta": "2026-11-30",
+  "fonte": {
+    "tipo": "instagram",
+    "profilo": "cucinabotanica",
+    "url": "https://www.instagram.com/p/DgM9oZjMDod/",
+    "codice_post": "DgM9oZjMDod"
+  },
+  "categorie": [
+    "pranzo",
+    "cena",
+    "pranzo ufficio"
+  ],
+  "porzioni": 2,
+  "tempo_totale_min": 60,
+  "tempo_attivo_min": 25,
+  "difficolta": "facile",
+  "tipo_piatto": "piatto unico",
+  "tag": [
+    "vegano",
+    "vegetariano",
+    "senza lattosio",
+    "legumi",
+    "forno",
+    "friggitrice ad aria",
+    "si conserva",
+    "da portare al lavoro"
+  ],
+  "nutrizione_porzione": {
+    "kcal": 488,
+    "proteine_g": 20.8,
+    "carboidrati_g": 56.0,
+    "grassi_g": 19.5,
+    "fibre_g": 18.6
+  },
+  "ingredienti": [
+    {
+      "nome": "cipolla rossa",
+      "quantita": 1,
+      "unita": "pz",
+      "grammi": 150,
+      "reparto": "Frutta e verdura",
+      "gruppo": "Verdure arrosto",
+      "opzionale": false
+    },
+    {
+      "nome": "carota",
+      "quantita": 2,
+      "unita": "pz",
+      "grammi": 200,
+      "reparto": "Frutta e verdura",
+      "gruppo": "Verdure arrosto",
+      "opzionale": false
+    },
+    {
+      "nome": "broccolo",
+      "quantita": 200,
+      "unita": "g",
+      "grammi": 200,
+      "reparto": "Frutta e verdura",
+      "gruppo": "Verdure arrosto",
+      "opzionale": false
+    },
+    {
+      "nome": "cavolo romanesco",
+      "quantita": 200,
+      "unita": "g",
+      "grammi": 200,
+      "reparto": "Frutta e verdura",
+      "gruppo": "Verdure arrosto",
+      "opzionale": false
+    },
+    {
+      "nome": "zucca delica",
+      "quantita": 400,
+      "unita": "g",
+      "grammi": 400,
+      "reparto": "Frutta e verdura",
+      "gruppo": "Verdure arrosto",
+      "opzionale": false
+    },
+    {
+      "nome": "olio extravergine d'oliva",
+      "quantita": 2,
+      "unita": "cucchiaino",
+      "grammi": 10,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Verdure arrosto",
+      "opzionale": false
+    },
+    {
+      "nome": "sale",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Verdure arrosto",
+      "opzionale": false
+    },
+    {
+      "nome": "pepe",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Verdure arrosto",
+      "opzionale": false
+    },
+    {
+      "nome": "ceci lessati",
+      "quantita": 200,
+      "unita": "g",
+      "grammi": 200,
+      "reparto": "Legumi e conserve",
+      "gruppo": "Polpette",
+      "opzionale": false
+    },
+    {
+      "nome": "pangrattato",
+      "quantita": 4,
+      "unita": "cucchiaio",
+      "grammi": 40,
+      "reparto": "Pane e sostituti",
+      "gruppo": "Polpette",
+      "opzionale": false
+    },
+    {
+      "nome": "olio extravergine d'oliva",
+      "quantita": 1,
+      "unita": "cucchiaino",
+      "grammi": 5,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Polpette",
+      "opzionale": false
+    },
+    {
+      "nome": "semi di sesamo",
+      "quantita": 10,
+      "unita": "g",
+      "grammi": 10,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Polpette",
+      "opzionale": false
+    },
+    {
+      "nome": "sale",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Polpette",
+      "opzionale": false
+    },
+    {
+      "nome": "bevanda di soia",
+      "quantita": 50,
+      "unita": "ml",
+      "grammi": 50,
+      "reparto": "Latticini e uova",
+      "gruppo": "Crema di broccoli al limone",
+      "opzionale": false
+    },
+    {
+      "nome": "olio extravergine d'oliva",
+      "quantita": 2,
+      "unita": "cucchiaino",
+      "grammi": 10,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Crema di broccoli al limone",
+      "opzionale": false
+    },
+    {
+      "nome": "limone",
+      "quantita": 0.5,
+      "unita": "pz",
+      "grammi": 50,
+      "reparto": "Frutta e verdura",
+      "gruppo": "Crema di broccoli al limone",
+      "opzionale": false
+    },
+    {
+      "nome": "sale",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Crema di broccoli al limone",
+      "opzionale": false
+    }
+  ],
+  "pranzo_ufficio": {
+    "porzioni": 4,
+    "ingredienti_base": [
+      {
+        "nome": "cipolla rossa",
+        "quantita": 2,
+        "unita": "pz",
+        "grammi": 300,
+        "reparto": "Frutta e verdura",
+        "gruppo": "Verdure arrosto",
+        "opzionale": false
+      },
+      {
+        "nome": "carota",
+        "quantita": 4,
+        "unita": "pz",
+        "grammi": 400,
+        "reparto": "Frutta e verdura",
+        "gruppo": "Verdure arrosto",
+        "opzionale": false
+      },
+      {
+        "nome": "broccolo",
+        "quantita": 400,
+        "unita": "g",
+        "grammi": 400,
+        "reparto": "Frutta e verdura",
+        "gruppo": "Verdure arrosto",
+        "opzionale": false
+      },
+      {
+        "nome": "cavolo romanesco",
+        "quantita": 400,
+        "unita": "g",
+        "grammi": 400,
+        "reparto": "Frutta e verdura",
+        "gruppo": "Verdure arrosto",
+        "opzionale": false
+      },
+      {
+        "nome": "zucca delica",
+        "quantita": 800,
+        "unita": "g",
+        "grammi": 800,
+        "reparto": "Frutta e verdura",
+        "gruppo": "Verdure arrosto",
+        "opzionale": false
+      },
+      {
+        "nome": "olio extravergine d'oliva",
+        "quantita": 4,
+        "unita": "cucchiaino",
+        "grammi": 20,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": "Verdure arrosto",
+        "opzionale": false
+      },
+      {
+        "nome": "sale",
+        "quantita": null,
+        "unita": "q.b.",
+        "grammi": null,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": "Verdure arrosto",
+        "opzionale": false
+      },
+      {
+        "nome": "pepe",
+        "quantita": null,
+        "unita": "q.b.",
+        "grammi": null,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": "Verdure arrosto",
+        "opzionale": false
+      },
+      {
+        "nome": "ceci lessati",
+        "quantita": 400,
+        "unita": "g",
+        "grammi": 400,
+        "reparto": "Legumi e conserve",
+        "gruppo": "Polpette",
+        "opzionale": false
+      },
+      {
+        "nome": "pangrattato",
+        "quantita": 7,
+        "unita": "cucchiaio",
+        "grammi": 70,
+        "reparto": "Pane e sostituti",
+        "gruppo": "Polpette",
+        "opzionale": false
+      },
+      {
+        "nome": "olio extravergine d'oliva",
+        "quantita": 2,
+        "unita": "cucchiaino",
+        "grammi": 10,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": "Polpette",
+        "opzionale": false
+      },
+      {
+        "nome": "semi di sesamo",
+        "quantita": 20,
+        "unita": "g",
+        "grammi": 20,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": "Polpette",
+        "opzionale": false
+      }
+    ],
+    "varianti": [
+      {
+        "nome": "Variante A – con crema di broccoli al limone",
+        "porzioni": 2,
+        "giorni": [
+          "martedì",
+          "extra"
+        ],
+        "quando": "lunedì",
+        "istruzioni": "Frulla i broccoli arrostiti con bevanda di soia, olio, succo di limone e un pizzico di sale e dividi la crema in due vasetti piccoli da portare a parte.",
+        "ingredienti_extra": [
+          {
+            "nome": "broccolo",
+            "quantita": 70,
+            "unita": "g",
+            "grammi": 70,
+            "reparto": "Frutta e verdura",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "bevanda di soia",
+            "quantita": 50,
+            "unita": "ml",
+            "grammi": 50,
+            "reparto": "Latticini e uova",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "olio extravergine d'oliva",
+            "quantita": 2,
+            "unita": "cucchiaino",
+            "grammi": 10,
+            "reparto": "Olio condimenti e spezie",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "limone",
+            "quantita": 0.5,
+            "unita": "pz",
+            "grammi": 50,
+            "reparto": "Frutta e verdura",
+            "gruppo": null,
+            "opzionale": false
+          }
+        ],
+        "nutrizione_porzione": {
+          "kcal": 489,
+          "proteine_g": 21.5,
+          "carboidrati_g": 55.2,
+          "grassi_g": 19.3,
+          "fibre_g": 19.5
+        }
+      },
+      {
+        "nome": "Variante B – con salsa di yogurt e tahina",
+        "porzioni": 1,
+        "giorni": [
+          "mercoledì"
+        ],
+        "quando": "lunedì",
+        "istruzioni": "Mescola yogurt, tahina, qualche goccia di limone e un pizzico di sale in un vasetto; portalo a parte e versalo sulle polpette dopo averle scaldate.",
+        "ingredienti_extra": [
+          {
+            "nome": "yogurt greco 0%",
+            "quantita": 80,
+            "unita": "g",
+            "grammi": 80,
+            "reparto": "Latticini e uova",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "tahina",
+            "quantita": 2,
+            "unita": "cucchiaino",
+            "grammi": 10,
+            "reparto": "Olio condimenti e spezie",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "limone",
+            "quantita": null,
+            "unita": "q.b.",
+            "grammi": null,
+            "reparto": "Frutta e verdura",
+            "gruppo": null,
+            "opzionale": false
+          }
+        ],
+        "nutrizione_porzione": {
+          "kcal": 531,
+          "proteine_g": 29.4,
+          "carboidrati_g": 57.6,
+          "grassi_g": 19.2,
+          "fibre_g": 19.4
+        }
+      },
+      {
+        "nome": "Variante C – con feta e rucola",
+        "porzioni": 1,
+        "giorni": [
+          "giovedì"
+        ],
+        "quando": "mattina stessa",
+        "istruzioni": "La mattina metti feta sbriciolata e rucola in un sacchetto o in un vasetto; aggiungile sopra dopo aver scaldato il piatto.",
+        "ingredienti_extra": [
+          {
+            "nome": "feta",
+            "quantita": 30,
+            "unita": "g",
+            "grammi": 30,
+            "reparto": "Latticini e uova",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "rucola",
+            "quantita": 20,
+            "unita": "g",
+            "grammi": 20,
+            "reparto": "Frutta e verdura",
+            "gruppo": null,
+            "opzionale": false
+          }
+        ],
+        "nutrizione_porzione": {
+          "kcal": 505,
+          "proteine_g": 24.3,
+          "carboidrati_g": 54.3,
+          "grassi_g": 19.8,
+          "fibre_g": 18.8
+        }
+      }
+    ],
+    "conservazione_giorni": 3,
+    "riscaldamento": "microonde 800 W, 2 min, mescola a metà e altri 30-60 s; salse aggiunte dopo"
+  }
+}

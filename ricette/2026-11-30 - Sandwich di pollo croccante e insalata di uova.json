@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "titolo": "Sandwich di pollo croccante e insalata di uova",
+  "file_md": "2026-11-30 - Sandwich di pollo croccante e insalata di uova.md",
+  "data_aggiunta": "2026-11-30",
+  "fonte": {
+    "tipo": "instagram",
+    "profilo": "alan_valca",
+    "url": "https://www.instagram.com/p/DgF38wWIgl4/",
+    "codice_post": "DgF38wWIgl4"
+  },
+  "categorie": [
+    "pranzo",
+    "cena"
+  ],
+  "porzioni": 2,
+  "tempo_totale_min": 50,
+  "tempo_attivo_min": 20,
+  "difficolta": "facile",
+  "tipo_piatto": "wrap o panino",
+  "tag": [
+    "carne bianca",
+    "forno",
+    "friggitrice ad aria"
+  ],
+  "nutrizione_porzione": {
+    "kcal": 435,
+    "proteine_g": 39.4,
+    "carboidrati_g": 37.0,
+    "grassi_g": 13.3,
+    "fibre_g": 3.8
+  },
+  "ingredienti": [
+    {
+      "nome": "uovo",
+      "quantita": 4,
+      "unita": "pz",
+      "grammi": 240,
+      "reparto": "Latticini e uova",
+      "gruppo": "Insalata di uova",
+      "opzionale": false
+    },
+    {
+      "nome": "yogurt greco 0%",
+      "quantita": 55,
+      "unita": "g",
+      "grammi": 55,
+      "reparto": "Latticini e uova",
+      "gruppo": "Insalata di uova",
+      "opzionale": false
+    },
+    {
+      "nome": "maionese light",
+      "quantita": 20,
+      "unita": "g",
+      "grammi": 20,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Insalata di uova",
+      "opzionale": false
+    },
+    {
+      "nome": "senape",
+      "quantita": 1.5,
+      "unita": "cucchiaino",
+      "grammi": 8,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Insalata di uova",
+      "opzionale": false
+    },
+    {
+      "nome": "salsa worcestershire",
+      "quantita": 1,
+      "unita": "cucchiaino",
+      "grammi": 5,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Insalata di uova",
+      "opzionale": false
+    },
+    {
+      "nome": "sale",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Insalata di uova",
+      "opzionale": false
+    },
+    {
+      "nome": "petto di pollo",
+      "quantita": 160,
+      "unita": "g",
+      "grammi": 160,
+      "reparto": "Carne e pesce",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "yogurt greco 0%",
+      "quantita": 30,
+      "unita": "g",
+      "grammi": 30,
+      "reparto": "Latticini e uova",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "salsa di soia",
+      "quantita": 1,
+      "unita": "cucchiaio",
+      "grammi": 11,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "paprika dolce",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "aglio in polvere",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "zenzero in polvere",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "pepe",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "cornflakes",
+      "quantita": 20,
+      "unita": "g",
+      "grammi": 20,
+      "reparto": "Pasta riso e cereali",
+      "gruppo": "Panatura",
+      "opzionale": false
+    },
+    {
+      "nome": "olio extravergine d'oliva",
+      "quantita": 1,
+      "unita": "cucchiaino",
+      "grammi": 5,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Panatura",
+      "opzionale": false
+    },
+    {
+      "nome": "pane in cassetta integrale",
+      "quantita": 4,
+      "unita": "pz",
+      "grammi": 120,
+      "reparto": "Pane e sostituti",
+      "gruppo": "Per assemblare",
+      "opzionale": false
+    }
+  ],
+  "pranzo_ufficio": null
+}

@@ -1,0 +1,417 @@
+{
+  "schema": 1,
+  "titolo": "Bocconcini di pollo alla fonduta light con riso",
+  "file_md": "2026-11-30 - Bocconcini di pollo alla fonduta light con riso.md",
+  "data_aggiunta": "2026-11-30",
+  "fonte": {
+    "tipo": "instagram",
+    "profilo": "alan_valca",
+    "url": "https://www.instagram.com/p/DgPsEIKs5aU/",
+    "codice_post": "DgPsEIKs5aU"
+  },
+  "categorie": [
+    "cena",
+    "cena post palestra",
+    "pranzo ufficio"
+  ],
+  "porzioni": 2,
+  "tempo_totale_min": 45,
+  "tempo_attivo_min": 20,
+  "difficolta": "facile",
+  "tipo_piatto": "piatto unico",
+  "tag": [
+    "carne bianca",
+    "friggitrice ad aria",
+    "forno",
+    "si conserva",
+    "da portare al lavoro"
+  ],
+  "nutrizione_porzione": {
+    "kcal": 630,
+    "proteine_g": 61.0,
+    "carboidrati_g": 62.0,
+    "grassi_g": 16.0,
+    "fibre_g": 0.6
+  },
+  "ingredienti": [
+    {
+      "nome": "petto di pollo",
+      "quantita": 350,
+      "unita": "g",
+      "grammi": 350,
+      "reparto": "Carne e pesce",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "amido di mais",
+      "quantita": 2,
+      "unita": "cucchiaio",
+      "grammi": 20,
+      "reparto": "Pasta riso e cereali",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "salsa di soia",
+      "quantita": 2,
+      "unita": "cucchiaio",
+      "grammi": 25,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "aglio in polvere",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "zenzero in polvere",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "paprika dolce",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "pepe",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "olio extravergine d'oliva",
+      "quantita": 1,
+      "unita": "cucchiaino",
+      "grammi": 5,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "formaggio spalmabile light",
+      "quantita": 100,
+      "unita": "g",
+      "grammi": 100,
+      "reparto": "Latticini e uova",
+      "gruppo": "Fonduta",
+      "opzionale": false
+    },
+    {
+      "nome": "mozzarella light",
+      "quantita": 50,
+      "unita": "g",
+      "grammi": 50,
+      "reparto": "Latticini e uova",
+      "gruppo": "Fonduta",
+      "opzionale": false
+    },
+    {
+      "nome": "parmigiano grattugiato",
+      "quantita": 25,
+      "unita": "g",
+      "grammi": 25,
+      "reparto": "Latticini e uova",
+      "gruppo": "Fonduta",
+      "opzionale": false
+    },
+    {
+      "nome": "latte scremato",
+      "quantita": 100,
+      "unita": "ml",
+      "grammi": 100,
+      "reparto": "Latticini e uova",
+      "gruppo": "Fonduta",
+      "opzionale": false
+    },
+    {
+      "nome": "riso",
+      "quantita": 120,
+      "unita": "g",
+      "grammi": 120,
+      "reparto": "Pasta riso e cereali",
+      "gruppo": "Per servire",
+      "opzionale": false
+    },
+    {
+      "nome": "prezzemolo",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Frutta e verdura",
+      "gruppo": "Per servire",
+      "opzionale": false
+    },
+    {
+      "nome": "sale",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Per servire",
+      "opzionale": false
+    }
+  ],
+  "pranzo_ufficio": {
+    "porzioni": 4,
+    "ingredienti_base": [
+      {
+        "nome": "petto di pollo",
+        "quantita": 700,
+        "unita": "g",
+        "grammi": 700,
+        "reparto": "Carne e pesce",
+        "gruppo": "Pollo",
+        "opzionale": false
+      },
+      {
+        "nome": "amido di mais",
+        "quantita": 3,
+        "unita": "cucchiaio",
+        "grammi": 35,
+        "reparto": "Pasta riso e cereali",
+        "gruppo": "Pollo",
+        "opzionale": false
+      },
+      {
+        "nome": "salsa di soia",
+        "quantita": 3,
+        "unita": "cucchiaio",
+        "grammi": 40,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": "Pollo",
+        "opzionale": false
+      },
+      {
+        "nome": "aglio in polvere",
+        "quantita": null,
+        "unita": "q.b.",
+        "grammi": null,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": "Pollo",
+        "opzionale": false
+      },
+      {
+        "nome": "zenzero in polvere",
+        "quantita": null,
+        "unita": "q.b.",
+        "grammi": null,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": "Pollo",
+        "opzionale": false
+      },
+      {
+        "nome": "paprika dolce",
+        "quantita": null,
+        "unita": "q.b.",
+        "grammi": null,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": "Pollo",
+        "opzionale": false
+      },
+      {
+        "nome": "pepe",
+        "quantita": null,
+        "unita": "q.b.",
+        "grammi": null,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": "Pollo",
+        "opzionale": false
+      },
+      {
+        "nome": "olio extravergine d'oliva",
+        "quantita": 2,
+        "unita": "cucchiaino",
+        "grammi": 10,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": "Pollo",
+        "opzionale": false
+      },
+      {
+        "nome": "formaggio spalmabile light",
+        "quantita": 180,
+        "unita": "g",
+        "grammi": 180,
+        "reparto": "Latticini e uova",
+        "gruppo": "Fonduta",
+        "opzionale": false
+      },
+      {
+        "nome": "mozzarella light",
+        "quantita": 100,
+        "unita": "g",
+        "grammi": 100,
+        "reparto": "Latticini e uova",
+        "gruppo": "Fonduta",
+        "opzionale": false
+      },
+      {
+        "nome": "parmigiano grattugiato",
+        "quantita": 40,
+        "unita": "g",
+        "grammi": 40,
+        "reparto": "Latticini e uova",
+        "gruppo": "Fonduta",
+        "opzionale": false
+      },
+      {
+        "nome": "latte scremato",
+        "quantita": 220,
+        "unita": "ml",
+        "grammi": 220,
+        "reparto": "Latticini e uova",
+        "gruppo": "Fonduta",
+        "opzionale": false
+      },
+      {
+        "nome": "riso",
+        "quantita": 180,
+        "unita": "g",
+        "grammi": 180,
+        "reparto": "Pasta riso e cereali",
+        "gruppo": "Per servire",
+        "opzionale": false
+      },
+      {
+        "nome": "prezzemolo",
+        "quantita": null,
+        "unita": "q.b.",
+        "grammi": null,
+        "reparto": "Frutta e verdura",
+        "gruppo": "Per servire",
+        "opzionale": false
+      }
+    ],
+    "varianti": [
+      {
+        "nome": "Variante A – con broccoli al vapore e limone",
+        "porzioni": 2,
+        "giorni": [
+          "martedì",
+          "extra"
+        ],
+        "quando": "lunedì",
+        "istruzioni": "Cuoci i broccoli 6-7 minuti in una pentola con 2 dita d'acqua e coperchio (fornello medio, fiamma media), finché la forchetta entra facilmente; scola, aggiungi scorza di limone e dividili nei due contenitori.",
+        "ingredienti_extra": [
+          {
+            "nome": "broccolo",
+            "quantita": 300,
+            "unita": "g",
+            "grammi": 300,
+            "reparto": "Frutta e verdura",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "limone",
+            "quantita": null,
+            "unita": "q.b.",
+            "grammi": null,
+            "reparto": "Frutta e verdura",
+            "gruppo": null,
+            "opzionale": false
+          }
+        ],
+        "nutrizione_porzione": {
+          "kcal": 596,
+          "proteine_g": 63.2,
+          "carboidrati_g": 53.5,
+          "grassi_g": 14.8,
+          "fibre_g": 5.0
+        }
+      },
+      {
+        "nome": "Variante B – con zucchine alla paprika",
+        "porzioni": 1,
+        "giorni": [
+          "mercoledì"
+        ],
+        "quando": "lunedì",
+        "istruzioni": "Taglia le zucchine a rondelle e cuocile 6-8 minuti in padella antiaderente (fornello medio, fiamma medio-alta) con 2 cucchiai d'acqua, sale e paprika, finché sono dorate e morbide.",
+        "ingredienti_extra": [
+          {
+            "nome": "zucchina",
+            "quantita": 150,
+            "unita": "g",
+            "grammi": 150,
+            "reparto": "Frutta e verdura",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "paprika affumicata",
+            "quantita": null,
+            "unita": "q.b.",
+            "grammi": null,
+            "reparto": "Olio condimenti e spezie",
+            "gruppo": null,
+            "opzionale": false
+          }
+        ],
+        "nutrizione_porzione": {
+          "kcal": 581,
+          "proteine_g": 60.7,
+          "carboidrati_g": 51.0,
+          "grassi_g": 14.6,
+          "fibre_g": 2.3
+        }
+      },
+      {
+        "nome": "Variante C – con spinacino e pomodorini crudi",
+        "porzioni": 1,
+        "giorni": [
+          "giovedì"
+        ],
+        "quando": "mattina stessa",
+        "istruzioni": "La mattina metti spinacino e pomodorini tagliati a metà in un contenitore a parte e aggiungili crudi dopo aver scaldato il piatto.",
+        "ingredienti_extra": [
+          {
+            "nome": "spinacino",
+            "quantita": 40,
+            "unita": "g",
+            "grammi": 40,
+            "reparto": "Frutta e verdura",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "pomodorino",
+            "quantita": 100,
+            "unita": "g",
+            "grammi": 100,
+            "reparto": "Frutta e verdura",
+            "gruppo": null,
+            "opzionale": false
+          }
+        ],
+        "nutrizione_porzione": {
+          "kcal": 584,
+          "proteine_g": 60.9,
+          "carboidrati_g": 52.5,
+          "grassi_g": 14.7,
+          "fibre_g": 2.5
+        }
+      }
+    ],
+    "conservazione_giorni": 3,
+    "riscaldamento": "microonde 800 W, 2 min con 1 cucchiaio d'acqua, mescola a metà e altri 60 s"
+  }
+}

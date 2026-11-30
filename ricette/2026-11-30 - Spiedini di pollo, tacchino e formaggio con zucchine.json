@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "titolo": "Spiedini di pollo, tacchino e formaggio con zucchine",
+  "file_md": "2026-11-30 - Spiedini di pollo, tacchino e formaggio con zucchine.md",
+  "data_aggiunta": "2026-11-30",
+  "fonte": {
+    "tipo": "instagram",
+    "profilo": "giuseppe_healthy",
+    "url": "https://www.instagram.com/p/DgNBv2cNeJ4/",
+    "codice_post": "DgNBv2cNeJ4"
+  },
+  "categorie": [
+    "pranzo",
+    "cena"
+  ],
+  "porzioni": 2,
+  "tempo_totale_min": 45,
+  "tempo_attivo_min": 20,
+  "difficolta": "facile",
+  "tipo_piatto": "secondo",
+  "tag": [
+    "carne bianca",
+    "forno",
+    "friggitrice ad aria"
+  ],
+  "nutrizione_porzione": {
+    "kcal": 403,
+    "proteine_g": 55.0,
+    "carboidrati_g": 15.3,
+    "grassi_g": 12.5,
+    "fibre_g": 2.9
+  },
+  "ingredienti": [
+    {
+      "nome": "petto di pollo",
+      "quantita": 300,
+      "unita": "g",
+      "grammi": 300,
+      "reparto": "Carne e pesce",
+      "gruppo": "Spiedini",
+      "opzionale": false
+    },
+    {
+      "nome": "fesa di tacchino",
+      "quantita": 80,
+      "unita": "g",
+      "grammi": 80,
+      "reparto": "Carne e pesce",
+      "gruppo": "Spiedini",
+      "opzionale": false
+    },
+    {
+      "nome": "formaggio a fette light",
+      "quantita": 60,
+      "unita": "g",
+      "grammi": 60,
+      "reparto": "Latticini e uova",
+      "gruppo": "Spiedini",
+      "opzionale": false
+    },
+    {
+      "nome": "pangrattato",
+      "quantita": 3,
+      "unita": "cucchiaio",
+      "grammi": 30,
+      "reparto": "Pane e sostituti",
+      "gruppo": "Panatura",
+      "opzionale": false
+    },
+    {
+      "nome": "parmigiano grattugiato",
+      "quantita": 10,
+      "unita": "g",
+      "grammi": 10,
+      "reparto": "Latticini e uova",
+      "gruppo": "Panatura",
+      "opzionale": false
+    },
+    {
+      "nome": "paprika dolce",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Panatura",
+      "opzionale": false
+    },
+    {
+      "nome": "sale",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Panatura",
+      "opzionale": false
+    },
+    {
+      "nome": "olio extravergine d'oliva",
+      "quantita": 1,
+      "unita": "cucchiaino",
+      "grammi": 5,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Panatura",
+      "opzionale": false
+    },
+    {
+      "nome": "zucchina",
+      "quantita": 400,
+      "unita": "g",
+      "grammi": 400,
+      "reparto": "Frutta e verdura",
+      "gruppo": "Contorno di zucchine",
+      "opzionale": false
+    },
+    {
+      "nome": "olio extravergine d'oliva",
+      "quantita": 1,
+      "unita": "cucchiaino",
+      "grammi": 5,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Contorno di zucchine",
+      "opzionale": false
+    },
+    {
+      "nome": "aglio",
+      "quantita": 1,
+      "unita": "spicchio",
+      "grammi": 5,
+      "reparto": "Frutta e verdura",
+      "gruppo": "Contorno di zucchine",
+      "opzionale": false
+    },
+    {
+      "nome": "sale",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Contorno di zucchine",
+      "opzionale": false
+    }
+  ],
+  "pranzo_ufficio": null
+}
