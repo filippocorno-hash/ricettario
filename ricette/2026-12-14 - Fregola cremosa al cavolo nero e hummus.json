@@ -1,0 +1,299 @@
+{
+  "schema": 1,
+  "titolo": "Fregola cremosa al cavolo nero e hummus",
+  "file_md": "2026-12-14 - Fregola cremosa al cavolo nero e hummus.md",
+  "data_aggiunta": "2026-12-14",
+  "fonte": {
+    "tipo": "instagram",
+    "profilo": "dietista.paolastavolone",
+    "url": "https://www.instagram.com/dietista.paolastavolone/p/Dg7S_Hljedh/",
+    "codice_post": "Dg7S_Hljedh"
+  },
+  "categorie": [
+    "cena",
+    "pranzo ufficio"
+  ],
+  "porzioni": 2,
+  "tempo_totale_min": 35,
+  "tempo_attivo_min": 20,
+  "difficolta": "facile",
+  "tipo_piatto": "primo",
+  "tag": [
+    "vegano",
+    "senza lattosio",
+    "legumi",
+    "si conserva",
+    "da portare al lavoro"
+  ],
+  "nutrizione_porzione": {
+    "kcal": 572,
+    "proteine_g": 17.8,
+    "carboidrati_g": 73.5,
+    "grassi_g": 22.2,
+    "fibre_g": 10.4
+  },
+  "ingredienti": [
+    {
+      "nome": "fregola",
+      "quantita": 160,
+      "unita": "g",
+      "grammi": 160,
+      "reparto": "Pasta riso e cereali",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "cavolo nero",
+      "quantita": 200,
+      "unita": "g",
+      "grammi": 200,
+      "reparto": "Frutta e verdura",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "cipolla bianca",
+      "quantita": 1,
+      "unita": "pz",
+      "grammi": 80,
+      "reparto": "Frutta e verdura",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "hummus di ceci",
+      "quantita": 140,
+      "unita": "g",
+      "grammi": 140,
+      "reparto": "Legumi e conserve",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "olio extravergine d'oliva",
+      "quantita": 2,
+      "unita": "cucchiaino",
+      "grammi": 10,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "acqua",
+      "quantita": 600,
+      "unita": "ml",
+      "grammi": null,
+      "reparto": "Altro",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "sale",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "pepe",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": null,
+      "opzionale": false
+    }
+  ],
+  "pranzo_ufficio": {
+    "porzioni": 4,
+    "ingredienti_base": [
+      {
+        "nome": "fregola",
+        "quantita": 320,
+        "unita": "g",
+        "grammi": 320,
+        "reparto": "Pasta riso e cereali",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "cavolo nero",
+        "quantita": 400,
+        "unita": "g",
+        "grammi": 400,
+        "reparto": "Frutta e verdura",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "cipolla bianca",
+        "quantita": 2,
+        "unita": "pz",
+        "grammi": 150,
+        "reparto": "Frutta e verdura",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "hummus di ceci",
+        "quantita": 280,
+        "unita": "g",
+        "grammi": 280,
+        "reparto": "Legumi e conserve",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "olio extravergine d'oliva",
+        "quantita": 1,
+        "unita": "cucchiaio",
+        "grammi": 15,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "acqua",
+        "quantita": 1100,
+        "unita": "ml",
+        "grammi": null,
+        "reparto": "Altro",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "sale",
+        "quantita": null,
+        "unita": "q.b.",
+        "grammi": null,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "pepe",
+        "quantita": null,
+        "unita": "q.b.",
+        "grammi": null,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": null,
+        "opzionale": false
+      }
+    ],
+    "varianti": [
+      {
+        "nome": "Variante A – con ceci al rosmarino",
+        "porzioni": 2,
+        "giorni": [
+          "martedì",
+          "extra"
+        ],
+        "quando": "lunedì",
+        "istruzioni": "Il lunedì sciacqua e asciuga i ceci, scaldali in un padellino antiaderente con il rosmarino sul fornello piccolo a fiamma media per 5 minuti, mescolando, finché si asciugano e prendono colore. Dividili nei due contenitori sopra la fregola.",
+        "ingredienti_extra": [
+          {
+            "nome": "ceci lessati",
+            "quantita": 120,
+            "unita": "g",
+            "grammi": 120,
+            "reparto": "Legumi e conserve",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "rosmarino",
+            "quantita": null,
+            "unita": "q.b.",
+            "grammi": null,
+            "reparto": "Olio condimenti e spezie",
+            "gruppo": null,
+            "opzionale": false
+          }
+        ],
+        "nutrizione_porzione": {
+          "kcal": 631,
+          "proteine_g": 22.0,
+          "carboidrati_g": 83.2,
+          "grassi_g": 22.4,
+          "fibre_g": 14.0
+        }
+      },
+      {
+        "nome": "Variante B – con feta e scorza di limone",
+        "porzioni": 1,
+        "giorni": [
+          "mercoledì"
+        ],
+        "quando": "mattina stessa",
+        "istruzioni": "La mattina sbriciola la feta in un vasetto con la scorza di limone grattugiata. In ufficio aggiungila sulla fregola appena riscaldata.",
+        "ingredienti_extra": [
+          {
+            "nome": "feta",
+            "quantita": 20,
+            "unita": "g",
+            "grammi": 20,
+            "reparto": "Latticini e uova",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "limone",
+            "quantita": 0.25,
+            "unita": "pz",
+            "grammi": 10,
+            "reparto": "Frutta e verdura",
+            "gruppo": null,
+            "opzionale": false
+          }
+        ],
+        "nutrizione_porzione": {
+          "kcal": 612,
+          "proteine_g": 21.0,
+          "carboidrati_g": 73.8,
+          "grassi_g": 25.1,
+          "fibre_g": 10.5
+        }
+      },
+      {
+        "nome": "Variante C – con semi di zucca tostati e peperoncino",
+        "porzioni": 1,
+        "giorni": [
+          "giovedì"
+        ],
+        "quando": "lunedì",
+        "istruzioni": "Il lunedì tosta i semi di zucca in un padellino asciutto sul fornello piccolo a fiamma medio-bassa per 2-3 minuti, finché scoppiettano. Mettili in un sacchetto a parte con un pizzico di peperoncino: si aggiungono dopo aver riscaldato, così restano croccanti.",
+        "ingredienti_extra": [
+          {
+            "nome": "semi di zucca",
+            "quantita": 10,
+            "unita": "g",
+            "grammi": 10,
+            "reparto": "Altro",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "peperoncino",
+            "quantita": null,
+            "unita": "q.b.",
+            "grammi": null,
+            "reparto": "Olio condimenti e spezie",
+            "gruppo": null,
+            "opzionale": false
+          }
+        ],
+        "nutrizione_porzione": {
+          "kcal": 616,
+          "proteine_g": 20.8,
+          "carboidrati_g": 74.4,
+          "grassi_g": 25.9,
+          "fibre_g": 11.0
+        }
+      }
+    ],
+    "conservazione_giorni": 3,
+    "riscaldamento": "microonde 800 W, 1 min e 30 s con coperchio socchiuso e 2 cucchiai d'acqua, mescola e altri 45-60 s"
+  }
+}

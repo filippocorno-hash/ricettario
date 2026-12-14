@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "titolo": "Pollo croccante glassato all'arancia con riso",
+  "file_md": "2026-12-11 - Pollo glassato con arancia e riso.md",
+  "data_aggiunta": "2026-12-11",
+  "fonte": {
+    "tipo": "instagram",
+    "profilo": "alan_valca",
+    "url": "https://www.instagram.com/alan_valca/reel/DgsfZbwo_mS/",
+    "codice_post": "DgsfZbwo_mS"
+  },
+  "categorie": [
+    "cena",
+    "cena post palestra"
+  ],
+  "porzioni": 2,
+  "tempo_totale_min": 55,
+  "tempo_attivo_min": 20,
+  "difficolta": "facile",
+  "tipo_piatto": "piatto unico",
+  "tag": [
+    "carne bianca",
+    "senza lattosio",
+    "friggitrice ad aria",
+    "forno"
+  ],
+  "nutrizione_porzione": {
+    "kcal": 614,
+    "proteine_g": 44.3,
+    "carboidrati_g": 95.4,
+    "grassi_g": 6.6,
+    "fibre_g": 1.5
+  },
+  "ingredienti": [
+    {
+      "nome": "petto di pollo",
+      "quantita": 300,
+      "unita": "g",
+      "grammi": 300,
+      "reparto": "Carne e pesce",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "uovo",
+      "quantita": 0.5,
+      "unita": "pz",
+      "grammi": 25,
+      "reparto": "Latticini e uova",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "amido di mais",
+      "quantita": 15,
+      "unita": "g",
+      "grammi": 15,
+      "reparto": "Altro",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "arancia",
+      "quantita": 1,
+      "unita": "pz",
+      "grammi": 220,
+      "reparto": "Frutta e verdura",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "paprika dolce",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "aglio in polvere",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "sale",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "pepe",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "olio extravergine d'oliva",
+      "quantita": 1,
+      "unita": "cucchiaino",
+      "grammi": 5,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Pollo",
+      "opzionale": false
+    },
+    {
+      "nome": "salsa di soia",
+      "quantita": 15,
+      "unita": "ml",
+      "grammi": 16,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Glassa",
+      "opzionale": false
+    },
+    {
+      "nome": "ketchup",
+      "quantita": 12,
+      "unita": "g",
+      "grammi": 12,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Glassa",
+      "opzionale": false
+    },
+    {
+      "nome": "miele",
+      "quantita": 1,
+      "unita": "cucchiaino",
+      "grammi": 8,
+      "reparto": "Altro",
+      "gruppo": "Glassa",
+      "opzionale": false
+    },
+    {
+      "nome": "aglio",
+      "quantita": 1,
+      "unita": "spicchio",
+      "grammi": 4,
+      "reparto": "Frutta e verdura",
+      "gruppo": "Glassa",
+      "opzionale": false
+    },
+    {
+      "nome": "zenzero in polvere",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Glassa",
+      "opzionale": false
+    },
+    {
+      "nome": "olio extravergine d'oliva",
+      "quantita": 0.5,
+      "unita": "cucchiaino",
+      "grammi": 2.5,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Glassa",
+      "opzionale": false
+    },
+    {
+      "nome": "riso",
+      "quantita": 200,
+      "unita": "g",
+      "grammi": 200,
+      "reparto": "Pasta riso e cereali",
+      "gruppo": "Per servire",
+      "opzionale": false
+    }
+  ],
+  "pranzo_ufficio": null
+}

@@ -1,0 +1,335 @@
+{
+  "schema": 1,
+  "titolo": "Riso e quinoa con tonno, cavolo nero e noci",
+  "file_md": "2026-12-04 - Riso e quinoa con tonno, cavolo nero e noci.md",
+  "data_aggiunta": "2026-12-04",
+  "fonte": {
+    "tipo": "instagram",
+    "profilo": "dietista.paolastavolone",
+    "url": "https://www.instagram.com/p/DgcZguVDQ5o/",
+    "codice_post": "DgcZguVDQ5o"
+  },
+  "categorie": [
+    "cena",
+    "pranzo ufficio"
+  ],
+  "porzioni": 2,
+  "tempo_totale_min": 30,
+  "tempo_attivo_min": 15,
+  "difficolta": "facile",
+  "tipo_piatto": "piatto unico",
+  "tag": [
+    "pesce",
+    "senza glutine",
+    "senza lattosio",
+    "si conserva",
+    "da portare al lavoro"
+  ],
+  "nutrizione_porzione": {
+    "kcal": 578,
+    "proteine_g": 39.9,
+    "carboidrati_g": 62.9,
+    "grassi_g": 19.4,
+    "fibre_g": 7.8
+  },
+  "ingredienti": [
+    {
+      "nome": "riso",
+      "quantita": 80,
+      "unita": "g",
+      "grammi": 80,
+      "reparto": "Pasta riso e cereali",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "quinoa",
+      "quantita": 80,
+      "unita": "g",
+      "grammi": 80,
+      "reparto": "Pasta riso e cereali",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "cavolo nero",
+      "quantita": 200,
+      "unita": "g",
+      "grammi": 200,
+      "reparto": "Frutta e verdura",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "aglio",
+      "quantita": 1,
+      "unita": "spicchio",
+      "grammi": 5,
+      "reparto": "Frutta e verdura",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "olio extravergine d'oliva",
+      "quantita": 2,
+      "unita": "cucchiaino",
+      "grammi": 10,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "tonno al naturale",
+      "quantita": 2,
+      "unita": "pz",
+      "grammi": 220,
+      "reparto": "Legumi e conserve",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "noci",
+      "quantita": 30,
+      "unita": "g",
+      "grammi": 30,
+      "reparto": "Altro",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "limone",
+      "quantita": 0.5,
+      "unita": "pz",
+      "grammi": 50,
+      "reparto": "Frutta e verdura",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "erbe aromatiche secche",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "sale",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "pepe",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": null,
+      "opzionale": false
+    }
+  ],
+  "pranzo_ufficio": {
+    "porzioni": 4,
+    "ingredienti_base": [
+      {
+        "nome": "riso",
+        "quantita": 160,
+        "unita": "g",
+        "grammi": 160,
+        "reparto": "Pasta riso e cereali",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "quinoa",
+        "quantita": 160,
+        "unita": "g",
+        "grammi": 160,
+        "reparto": "Pasta riso e cereali",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "cavolo nero",
+        "quantita": 400,
+        "unita": "g",
+        "grammi": 400,
+        "reparto": "Frutta e verdura",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "aglio",
+        "quantita": 1,
+        "unita": "spicchio",
+        "grammi": 5,
+        "reparto": "Frutta e verdura",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "olio extravergine d'oliva",
+        "quantita": 3,
+        "unita": "cucchiaino",
+        "grammi": 15,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "tonno al naturale",
+        "quantita": 4,
+        "unita": "pz",
+        "grammi": 440,
+        "reparto": "Legumi e conserve",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "limone",
+        "quantita": 1,
+        "unita": "pz",
+        "grammi": 100,
+        "reparto": "Frutta e verdura",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "erbe aromatiche secche",
+        "quantita": null,
+        "unita": "q.b.",
+        "grammi": null,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "sale",
+        "quantita": null,
+        "unita": "q.b.",
+        "grammi": null,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "pepe",
+        "quantita": null,
+        "unita": "q.b.",
+        "grammi": null,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": null,
+        "opzionale": false
+      }
+    ],
+    "varianti": [
+      {
+        "nome": "Variante A – con noci tostate",
+        "porzioni": 2,
+        "giorni": [
+          "martedì",
+          "extra"
+        ],
+        "quando": "lunedì",
+        "istruzioni": "Tosta le noci nella padella asciutta (fornello medio, fiamma media, 2 minuti), tritale e dividile in 2 sacchetti o vasetti: aggiungile al momento per tenerle croccanti.",
+        "ingredienti_extra": [
+          {
+            "nome": "noci",
+            "quantita": 30,
+            "unita": "g",
+            "grammi": 30,
+            "reparto": "Altro",
+            "gruppo": null,
+            "opzionale": false
+          }
+        ],
+        "nutrizione_porzione": {
+          "kcal": 567,
+          "proteine_g": 39.9,
+          "carboidrati_g": 62.8,
+          "grassi_g": 18.2,
+          "fibre_g": 7.8
+        }
+      },
+      {
+        "nome": "Variante B – con pomodorini e olive taggiasche",
+        "porzioni": 1,
+        "giorni": [
+          "mercoledì"
+        ],
+        "quando": "mattina stessa",
+        "istruzioni": "La mattina taglia i pomodorini a metà e mettili con le olive in un vasetto; se scaldi il piatto aggiungili dopo.",
+        "ingredienti_extra": [
+          {
+            "nome": "pomodorino",
+            "quantita": 80,
+            "unita": "g",
+            "grammi": 80,
+            "reparto": "Frutta e verdura",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "olive taggiasche",
+            "quantita": 15,
+            "unita": "g",
+            "grammi": 15,
+            "reparto": "Legumi e conserve",
+            "gruppo": null,
+            "opzionale": false
+          }
+        ],
+        "nutrizione_porzione": {
+          "kcal": 500,
+          "proteine_g": 38.7,
+          "carboidrati_g": 64.9,
+          "grassi_g": 10.3,
+          "fibre_g": 8.3
+        }
+      },
+      {
+        "nome": "Variante C – con ceci e paprika affumicata",
+        "porzioni": 1,
+        "giorni": [
+          "giovedì"
+        ],
+        "quando": "lunedì",
+        "istruzioni": "Sciacqua i ceci, condiscili con un pizzico di paprika affumicata e mescolali direttamente nella porzione del giovedì.",
+        "ingredienti_extra": [
+          {
+            "nome": "ceci lessati",
+            "quantita": 60,
+            "unita": "g",
+            "grammi": 60,
+            "reparto": "Legumi e conserve",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "paprika affumicata",
+            "quantita": null,
+            "unita": "q.b.",
+            "grammi": null,
+            "reparto": "Olio condimenti e spezie",
+            "gruppo": null,
+            "opzionale": false
+          }
+        ],
+        "nutrizione_porzione": {
+          "kcal": 535,
+          "proteine_g": 42.0,
+          "carboidrati_g": 71.6,
+          "grassi_g": 9.4,
+          "fibre_g": 10.8
+        }
+      }
+    ],
+    "conservazione_giorni": 3,
+    "riscaldamento": "meglio fredda o tiepida; se scaldata: microonde 800 W, 1 min 30 s, mescola e altri 30 s"
+  }
+}

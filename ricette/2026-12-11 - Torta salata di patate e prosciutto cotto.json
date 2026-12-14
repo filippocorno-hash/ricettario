@@ -1,0 +1,343 @@
+{
+  "schema": 1,
+  "titolo": "Torta salata di patate con prosciutto cotto e mozzarella",
+  "file_md": "2026-12-11 - Torta salata di patate e prosciutto cotto.md",
+  "data_aggiunta": "2026-12-11",
+  "fonte": {
+    "tipo": "instagram",
+    "profilo": "giuseppe_healthy",
+    "url": "https://www.instagram.com/giuseppe_healthy/reel/Dgr62ORNq41/",
+    "codice_post": "Dgr62ORNq41"
+  },
+  "categorie": [
+    "pranzo",
+    "cena",
+    "pranzo ufficio"
+  ],
+  "porzioni": 2,
+  "tempo_totale_min": 50,
+  "tempo_attivo_min": 20,
+  "difficolta": "facile",
+  "tipo_piatto": "piatto unico",
+  "tag": [
+    "forno",
+    "si conserva",
+    "da portare al lavoro"
+  ],
+  "nutrizione_porzione": {
+    "kcal": 478,
+    "proteine_g": 27.6,
+    "carboidrati_g": 60.1,
+    "grassi_g": 14.7,
+    "fibre_g": 4.7
+  },
+  "ingredienti": [
+    {
+      "nome": "patata",
+      "quantita": 500,
+      "unita": "g",
+      "grammi": 500,
+      "reparto": "Frutta e verdura",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "parmigiano grattugiato",
+      "quantita": 25,
+      "unita": "g",
+      "grammi": 25,
+      "reparto": "Latticini e uova",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "pangrattato",
+      "quantita": 40,
+      "unita": "g",
+      "grammi": 40,
+      "reparto": "Pane e sostituti",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "olio extravergine d'oliva",
+      "quantita": 2,
+      "unita": "cucchiaino",
+      "grammi": 10,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "prosciutto cotto sgrassato",
+      "quantita": 100,
+      "unita": "g",
+      "grammi": 100,
+      "reparto": "Carne e pesce",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "mozzarella light",
+      "quantita": 60,
+      "unita": "g",
+      "grammi": 60,
+      "reparto": "Latticini e uova",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "rosmarino",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "sale",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "pepe",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": null,
+      "opzionale": false
+    }
+  ],
+  "pranzo_ufficio": {
+    "porzioni": 4,
+    "ingredienti_base": [
+      {
+        "nome": "patata",
+        "quantita": 1000,
+        "unita": "g",
+        "grammi": 1000,
+        "reparto": "Frutta e verdura",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "parmigiano grattugiato",
+        "quantita": 50,
+        "unita": "g",
+        "grammi": 50,
+        "reparto": "Latticini e uova",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "pangrattato",
+        "quantita": 70,
+        "unita": "g",
+        "grammi": 70,
+        "reparto": "Pane e sostituti",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "olio extravergine d'oliva",
+        "quantita": 1,
+        "unita": "cucchiaio",
+        "grammi": 15,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "prosciutto cotto sgrassato",
+        "quantita": 200,
+        "unita": "g",
+        "grammi": 200,
+        "reparto": "Carne e pesce",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "mozzarella light",
+        "quantita": 120,
+        "unita": "g",
+        "grammi": 120,
+        "reparto": "Latticini e uova",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "rosmarino",
+        "quantita": null,
+        "unita": "q.b.",
+        "grammi": null,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "sale",
+        "quantita": null,
+        "unita": "q.b.",
+        "grammi": null,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": null,
+        "opzionale": false
+      },
+      {
+        "nome": "pepe",
+        "quantita": null,
+        "unita": "q.b.",
+        "grammi": null,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": null,
+        "opzionale": false
+      }
+    ],
+    "varianti": [
+      {
+        "nome": "Variante A – con spinaci saltati",
+        "porzioni": 2,
+        "giorni": [
+          "martedì",
+          "extra"
+        ],
+        "quando": "lunedì",
+        "istruzioni": "Il lunedì, mentre la torta è in forno, salta gli spinaci con l'aglio e l'olio in padella sul fornello medio a fiamma media per 4-5 minuti, finché sono appassiti e asciutti. Dividili in due contenitori piccoli e mettili in frigo con la torta.",
+        "ingredienti_extra": [
+          {
+            "nome": "spinaci",
+            "quantita": 300,
+            "unita": "g",
+            "grammi": 300,
+            "reparto": "Frutta e verdura",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "aglio",
+            "quantita": 1,
+            "unita": "spicchio",
+            "grammi": 4,
+            "reparto": "Frutta e verdura",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "olio extravergine d'oliva",
+            "quantita": 1,
+            "unita": "cucchiaino",
+            "grammi": 5,
+            "reparto": "Olio condimenti e spezie",
+            "gruppo": null,
+            "opzionale": false
+          }
+        ],
+        "nutrizione_porzione": {
+          "kcal": 528,
+          "proteine_g": 32.5,
+          "carboidrati_g": 62.8,
+          "grassi_g": 16.9,
+          "fibre_g": 7.5
+        }
+      },
+      {
+        "nome": "Variante B – con insalata di finocchio e limone",
+        "porzioni": 1,
+        "giorni": [
+          "mercoledì"
+        ],
+        "quando": "mattina stessa",
+        "istruzioni": "La mattina affetta sottile il finocchio e mettilo in un contenitore con il succo di limone (non annerisce). Olio e sale aggiungili al momento.",
+        "ingredienti_extra": [
+          {
+            "nome": "finocchio",
+            "quantita": 150,
+            "unita": "g",
+            "grammi": 150,
+            "reparto": "Frutta e verdura",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "limone",
+            "quantita": 0.25,
+            "unita": "pz",
+            "grammi": 25,
+            "reparto": "Frutta e verdura",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "olio extravergine d'oliva",
+            "quantita": 1,
+            "unita": "cucchiaino",
+            "grammi": 5,
+            "reparto": "Olio condimenti e spezie",
+            "gruppo": null,
+            "opzionale": false
+          }
+        ],
+        "nutrizione_porzione": {
+          "kcal": 533,
+          "proteine_g": 29.3,
+          "carboidrati_g": 62.1,
+          "grassi_g": 18.4,
+          "fibre_g": 8.4
+        }
+      },
+      {
+        "nome": "Variante C – con salsa yogurt e senape e rucola",
+        "porzioni": 1,
+        "giorni": [
+          "giovedì"
+        ],
+        "quando": "mattina stessa",
+        "istruzioni": "La mattina mescola yogurt e senape in un vasetto; la rucola va in un sacchetto. In ufficio scalda la torta e servila con la salsa fredda e la rucola.",
+        "ingredienti_extra": [
+          {
+            "nome": "yogurt greco 0%",
+            "quantita": 60,
+            "unita": "g",
+            "grammi": 60,
+            "reparto": "Latticini e uova",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "senape",
+            "quantita": 1,
+            "unita": "cucchiaino",
+            "grammi": 5,
+            "reparto": "Olio condimenti e spezie",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "rucola",
+            "quantita": 30,
+            "unita": "g",
+            "grammi": 30,
+            "reparto": "Frutta e verdura",
+            "gruppo": null,
+            "opzionale": false
+          }
+        ],
+        "nutrizione_porzione": {
+          "kcal": 501,
+          "proteine_g": 34.5,
+          "carboidrati_g": 61.8,
+          "grassi_g": 13.8,
+          "fibre_g": 5.3
+        }
+      }
+    ],
+    "conservazione_giorni": 3,
+    "riscaldamento": "microonde 800 W, 1 min e 30 s con coperchio socchiuso, poi altri 30 s se serve; buona anche a temperatura ambiente"
+  }
+}

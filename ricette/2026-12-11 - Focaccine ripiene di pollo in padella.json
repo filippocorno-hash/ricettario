@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "titolo": "Focaccine ripiene di pollo cremoso in padella",
+  "file_md": "2026-12-11 - Focaccine ripiene di pollo in padella.md",
+  "data_aggiunta": "2026-12-11",
+  "fonte": {
+    "tipo": "instagram",
+    "profilo": "giuseppe_healthy",
+    "url": "https://www.instagram.com/giuseppe_healthy/reel/DgpYBcdt90d/",
+    "codice_post": "DgpYBcdt90d"
+  },
+  "categorie": [
+    "cena post palestra"
+  ],
+  "porzioni": 2,
+  "tempo_totale_min": 40,
+  "tempo_attivo_min": 30,
+  "difficolta": "facile",
+  "tipo_piatto": "wrap o panino",
+  "tag": [
+    "carne bianca"
+  ],
+  "nutrizione_porzione": {
+    "kcal": 770,
+    "proteine_g": 57.8,
+    "carboidrati_g": 97.2,
+    "grassi_g": 15.9,
+    "fibre_g": 5.0
+  },
+  "ingredienti": [
+    {
+      "nome": "pasta per pizza in rotolo",
+      "quantita": 1,
+      "unita": "pz",
+      "grammi": 400,
+      "reparto": "Pane e sostituti",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "petto di pollo",
+      "quantita": 300,
+      "unita": "g",
+      "grammi": 300,
+      "reparto": "Carne e pesce",
+      "gruppo": "Ripieno",
+      "opzionale": false
+    },
+    {
+      "nome": "formaggio spalmabile light",
+      "quantita": 30,
+      "unita": "g",
+      "grammi": 30,
+      "reparto": "Latticini e uova",
+      "gruppo": "Ripieno",
+      "opzionale": false
+    },
+    {
+      "nome": "mozzarella light",
+      "quantita": 80,
+      "unita": "g",
+      "grammi": 80,
+      "reparto": "Latticini e uova",
+      "gruppo": "Ripieno",
+      "opzionale": false
+    },
+    {
+      "nome": "olio extravergine d'oliva",
+      "quantita": 1,
+      "unita": "cucchiaino",
+      "grammi": 5,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Ripieno",
+      "opzionale": false
+    },
+    {
+      "nome": "paprika dolce",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Ripieno",
+      "opzionale": false
+    },
+    {
+      "nome": "curry in polvere",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Ripieno",
+      "opzionale": false
+    },
+    {
+      "nome": "sale",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Ripieno",
+      "opzionale": false
+    },
+    {
+      "nome": "pepe",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Ripieno",
+      "opzionale": false
+    }
+  ],
+  "pranzo_ufficio": null
+}

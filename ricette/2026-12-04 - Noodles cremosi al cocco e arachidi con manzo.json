@@ -1,0 +1,397 @@
+{
+  "schema": 1,
+  "titolo": "Noodles cremosi al cocco e arachidi con manzo",
+  "file_md": "2026-12-04 - Noodles cremosi al cocco e arachidi con manzo.md",
+  "data_aggiunta": "2026-12-04",
+  "fonte": {
+    "tipo": "instagram",
+    "profilo": "alan_valca",
+    "url": "https://www.instagram.com/p/DgdCvAaot4U/",
+    "codice_post": "DgdCvAaot4U"
+  },
+  "categorie": [
+    "cena",
+    "pranzo ufficio"
+  ],
+  "porzioni": 2,
+  "tempo_totale_min": 25,
+  "tempo_attivo_min": 20,
+  "difficolta": "facile",
+  "tipo_piatto": "piatto unico",
+  "tag": [
+    "carne rossa",
+    "senza lattosio",
+    "si conserva",
+    "da portare al lavoro"
+  ],
+  "nutrizione_porzione": {
+    "kcal": 529,
+    "proteine_g": 30.7,
+    "carboidrati_g": 63.0,
+    "grassi_g": 16.2,
+    "fibre_g": 3.7
+  },
+  "ingredienti": [
+    {
+      "nome": "noodles di grano secchi",
+      "quantita": 150,
+      "unita": "g",
+      "grammi": 150,
+      "reparto": "Pasta riso e cereali",
+      "gruppo": "Base",
+      "opzionale": false
+    },
+    {
+      "nome": "bevanda al cocco senza zuccheri",
+      "quantita": 250,
+      "unita": "ml",
+      "grammi": 250,
+      "reparto": "Latticini e uova",
+      "gruppo": "Salsa",
+      "opzionale": false
+    },
+    {
+      "nome": "burro d'arachidi",
+      "quantita": 25,
+      "unita": "g",
+      "grammi": 25,
+      "reparto": "Altro",
+      "gruppo": "Salsa",
+      "opzionale": false
+    },
+    {
+      "nome": "salsa di soia",
+      "quantita": 1,
+      "unita": "cucchiaio",
+      "grammi": 15,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Salsa",
+      "opzionale": false
+    },
+    {
+      "nome": "concentrato di pomodoro",
+      "quantita": 10,
+      "unita": "g",
+      "grammi": 10,
+      "reparto": "Legumi e conserve",
+      "gruppo": "Salsa",
+      "opzionale": false
+    },
+    {
+      "nome": "peperoncino",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Salsa",
+      "opzionale": false
+    },
+    {
+      "nome": "brodo vegetale",
+      "quantita": 150,
+      "unita": "ml",
+      "grammi": 150,
+      "reparto": "Altro",
+      "gruppo": "Salsa",
+      "opzionale": false
+    },
+    {
+      "nome": "macinato di manzo magro",
+      "quantita": 160,
+      "unita": "g",
+      "grammi": 160,
+      "reparto": "Carne e pesce",
+      "gruppo": "Carne",
+      "opzionale": false
+    },
+    {
+      "nome": "salsa di soia",
+      "quantita": 1,
+      "unita": "cucchiaio",
+      "grammi": 15,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Carne",
+      "opzionale": false
+    },
+    {
+      "nome": "miele",
+      "quantita": 2,
+      "unita": "cucchiaino",
+      "grammi": 10,
+      "reparto": "Altro",
+      "gruppo": "Carne",
+      "opzionale": false
+    },
+    {
+      "nome": "olio extravergine d'oliva",
+      "quantita": 1,
+      "unita": "cucchiaino",
+      "grammi": 5,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Carne",
+      "opzionale": false
+    },
+    {
+      "nome": "aglio in polvere",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Carne",
+      "opzionale": false
+    },
+    {
+      "nome": "zenzero in polvere",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Carne",
+      "opzionale": false
+    },
+    {
+      "nome": "cipollotto",
+      "quantita": 1,
+      "unita": "pz",
+      "grammi": 20,
+      "reparto": "Frutta e verdura",
+      "gruppo": "Per servire",
+      "opzionale": false
+    }
+  ],
+  "pranzo_ufficio": {
+    "porzioni": 4,
+    "ingredienti_base": [
+      {
+        "nome": "noodles di grano secchi",
+        "quantita": 300,
+        "unita": "g",
+        "grammi": 300,
+        "reparto": "Pasta riso e cereali",
+        "gruppo": "Base",
+        "opzionale": false
+      },
+      {
+        "nome": "bevanda al cocco senza zuccheri",
+        "quantita": 500,
+        "unita": "ml",
+        "grammi": 500,
+        "reparto": "Latticini e uova",
+        "gruppo": "Salsa",
+        "opzionale": false
+      },
+      {
+        "nome": "burro d'arachidi",
+        "quantita": 50,
+        "unita": "g",
+        "grammi": 50,
+        "reparto": "Altro",
+        "gruppo": "Salsa",
+        "opzionale": false
+      },
+      {
+        "nome": "salsa di soia",
+        "quantita": 2,
+        "unita": "cucchiaio",
+        "grammi": 30,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": "Salsa",
+        "opzionale": false
+      },
+      {
+        "nome": "concentrato di pomodoro",
+        "quantita": 20,
+        "unita": "g",
+        "grammi": 20,
+        "reparto": "Legumi e conserve",
+        "gruppo": "Salsa",
+        "opzionale": false
+      },
+      {
+        "nome": "peperoncino",
+        "quantita": null,
+        "unita": "q.b.",
+        "grammi": null,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": "Salsa",
+        "opzionale": false
+      },
+      {
+        "nome": "brodo vegetale",
+        "quantita": 350,
+        "unita": "ml",
+        "grammi": 350,
+        "reparto": "Altro",
+        "gruppo": "Salsa",
+        "opzionale": false
+      },
+      {
+        "nome": "macinato di manzo magro",
+        "quantita": 320,
+        "unita": "g",
+        "grammi": 320,
+        "reparto": "Carne e pesce",
+        "gruppo": "Carne",
+        "opzionale": false
+      },
+      {
+        "nome": "salsa di soia",
+        "quantita": 2,
+        "unita": "cucchiaio",
+        "grammi": 30,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": "Carne",
+        "opzionale": false
+      },
+      {
+        "nome": "miele",
+        "quantita": 3,
+        "unita": "cucchiaino",
+        "grammi": 15,
+        "reparto": "Altro",
+        "gruppo": "Carne",
+        "opzionale": false
+      },
+      {
+        "nome": "olio extravergine d'oliva",
+        "quantita": 1,
+        "unita": "cucchiaino",
+        "grammi": 5,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": "Carne",
+        "opzionale": false
+      },
+      {
+        "nome": "aglio in polvere",
+        "quantita": null,
+        "unita": "q.b.",
+        "grammi": null,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": "Carne",
+        "opzionale": false
+      },
+      {
+        "nome": "zenzero in polvere",
+        "quantita": null,
+        "unita": "q.b.",
+        "grammi": null,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": "Carne",
+        "opzionale": false
+      },
+      {
+        "nome": "cipollotto",
+        "quantita": 2,
+        "unita": "pz",
+        "grammi": 40,
+        "reparto": "Frutta e verdura",
+        "gruppo": "Per servire",
+        "opzionale": false
+      }
+    ],
+    "varianti": [
+      {
+        "nome": "Variante A – con zucchine saltate",
+        "porzioni": 2,
+        "giorni": [
+          "martedì",
+          "extra"
+        ],
+        "quando": "lunedì",
+        "istruzioni": "Taglia le zucchine a mezzelune e saltale nella padella della carne (fornello grande, fiamma medio-alta) con l'olio per 5-6 minuti, finché sono dorate ma ancora sode. Dividile nei 2 contenitori del martedì e della porzione extra.",
+        "ingredienti_extra": [
+          {
+            "nome": "zucchina",
+            "quantita": 200,
+            "unita": "g",
+            "grammi": 200,
+            "reparto": "Frutta e verdura",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "olio extravergine d'oliva",
+            "quantita": 1,
+            "unita": "cucchiaino",
+            "grammi": 5,
+            "reparto": "Olio condimenti e spezie",
+            "gruppo": null,
+            "opzionale": false
+          }
+        ],
+        "nutrizione_porzione": {
+          "kcal": 548,
+          "proteine_g": 32.0,
+          "carboidrati_g": 63.5,
+          "grassi_g": 17.6,
+          "fibre_g": 4.9
+        }
+      },
+      {
+        "nome": "Variante B – con arachidi tostate e lime",
+        "porzioni": 1,
+        "giorni": [
+          "mercoledì"
+        ],
+        "quando": "lunedì",
+        "istruzioni": "Trita grossolanamente le arachidi e mettile in un vasetto a parte con lo spicchio di lime: aggiungile solo dopo aver scaldato i noodles, così restano croccanti.",
+        "ingredienti_extra": [
+          {
+            "nome": "arachidi tostate",
+            "quantita": 10,
+            "unita": "g",
+            "grammi": 10,
+            "reparto": "Altro",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "lime",
+            "quantita": 0.5,
+            "unita": "pz",
+            "grammi": 30,
+            "reparto": "Frutta e verdura",
+            "gruppo": null,
+            "opzionale": false
+          }
+        ],
+        "nutrizione_porzione": {
+          "kcal": 584,
+          "proteine_g": 33.5,
+          "carboidrati_g": 65.9,
+          "grassi_g": 20.0,
+          "fibre_g": 5.3
+        }
+      },
+      {
+        "nome": "Variante C – con uovo sodo",
+        "porzioni": 1,
+        "giorni": [
+          "giovedì"
+        ],
+        "quando": "lunedì",
+        "istruzioni": "Cuoci l'uovo in un pentolino d'acqua sul fornello piccolo: dal bollore 9 minuti a fiamma media, poi in acqua fredda. Conservalo in frigo col guscio, sbuccialo e taglialo a metà sopra i noodles dopo averli scaldati.",
+        "ingredienti_extra": [
+          {
+            "nome": "uovo",
+            "quantita": 1,
+            "unita": "pz",
+            "grammi": 60,
+            "reparto": "Latticini e uova",
+            "gruppo": null,
+            "opzionale": false
+          }
+        ],
+        "nutrizione_porzione": {
+          "kcal": 592,
+          "proteine_g": 38.2,
+          "carboidrati_g": 62.1,
+          "grassi_g": 20.2,
+          "fibre_g": 3.7
+        }
+      }
+    ],
+    "conservazione_giorni": 3,
+    "riscaldamento": "microonde 800 W, 2 min con 1-2 cucchiai d'acqua, mescola a metà e altri 30-60 s"
+  }
+}

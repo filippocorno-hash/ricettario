@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "titolo": "Spiedini di piadina arrotolata con manzo e mozzarella",
+  "file_md": "2026-12-11 - Spiedini di piadina e macinato di manzo.md",
+  "data_aggiunta": "2026-12-11",
+  "fonte": {
+    "tipo": "instagram",
+    "profilo": "giuseppe_healthy",
+    "url": "https://www.instagram.com/giuseppe_healthy/reel/DghmljvoSTd/",
+    "codice_post": "DghmljvoSTd"
+  },
+  "categorie": [
+    "cena"
+  ],
+  "porzioni": 2,
+  "tempo_totale_min": 30,
+  "tempo_attivo_min": 15,
+  "difficolta": "facile",
+  "tipo_piatto": "wrap o panino",
+  "tag": [
+    "carne rossa",
+    "friggitrice ad aria",
+    "forno"
+  ],
+  "nutrizione_porzione": {
+    "kcal": 553,
+    "proteine_g": 53.1,
+    "carboidrati_g": 40.4,
+    "grassi_g": 20.1,
+    "fibre_g": 2.0
+  },
+  "ingredienti": [
+    {
+      "nome": "piadina",
+      "quantita": 2,
+      "unita": "pz",
+      "grammi": 160,
+      "reparto": "Pane e sostituti",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "macinato di manzo magro",
+      "quantita": 400,
+      "unita": "g",
+      "grammi": 400,
+      "reparto": "Carne e pesce",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "mozzarella light",
+      "quantita": 50,
+      "unita": "g",
+      "grammi": 50,
+      "reparto": "Latticini e uova",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "olio extravergine d'oliva",
+      "quantita": 1,
+      "unita": "cucchiaino",
+      "grammi": 5,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "sale",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "pepe",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "paprika dolce",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "origano",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": null,
+      "opzionale": false
+    }
+  ],
+  "pranzo_ufficio": null
+}

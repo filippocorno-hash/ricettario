@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "titolo": "Riso con merluzzo, cavoletti di Bruxelles e limone",
+  "file_md": "2026-12-04 - Riso con merluzzo, cavoletti di Bruxelles e limone.md",
+  "data_aggiunta": "2026-12-04",
+  "fonte": {
+    "tipo": "instagram",
+    "profilo": "dietista.paolastavolone",
+    "url": "https://www.instagram.com/p/DgcZguVDQ5o/",
+    "codice_post": "DgcZguVDQ5o"
+  },
+  "categorie": [
+    "cena"
+  ],
+  "porzioni": 2,
+  "tempo_totale_min": 30,
+  "tempo_attivo_min": 15,
+  "difficolta": "facile",
+  "tipo_piatto": "piatto unico",
+  "tag": [
+    "pesce",
+    "senza glutine",
+    "senza lattosio"
+  ],
+  "nutrizione_porzione": {
+    "kcal": 526,
+    "proteine_g": 37.3,
+    "carboidrati_g": 72.1,
+    "grassi_g": 11.6,
+    "fibre_g": 8.6
+  },
+  "ingredienti": [
+    {
+      "nome": "riso",
+      "quantita": 160,
+      "unita": "g",
+      "grammi": 160,
+      "reparto": "Pasta riso e cereali",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "merluzzo",
+      "quantita": 300,
+      "unita": "g",
+      "grammi": 300,
+      "reparto": "Carne e pesce",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "cavoletti di Bruxelles",
+      "quantita": 300,
+      "unita": "g",
+      "grammi": 300,
+      "reparto": "Frutta e verdura",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "aglio",
+      "quantita": 1,
+      "unita": "spicchio",
+      "grammi": 5,
+      "reparto": "Frutta e verdura",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "olio extravergine d'oliva",
+      "quantita": 4,
+      "unita": "cucchiaino",
+      "grammi": 20,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "limone",
+      "quantita": 1,
+      "unita": "pz",
+      "grammi": 100,
+      "reparto": "Frutta e verdura",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "prezzemolo",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Frutta e verdura",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "sale",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "pepe",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": null,
+      "opzionale": false
+    }
+  ],
+  "pranzo_ufficio": null
+}

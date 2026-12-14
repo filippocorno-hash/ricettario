@@ -1,0 +1,348 @@
+{
+  "schema": 1,
+  "titolo": "Lenticchie con patate novelle e carote arrosto alla tahina",
+  "file_md": "2026-12-04 - Lenticchie con patate novelle e carote arrosto alla tahina.md",
+  "data_aggiunta": "2026-12-04",
+  "fonte": {
+    "tipo": "instagram",
+    "profilo": "dietista.paolastavolone",
+    "url": "https://www.instagram.com/p/DgcZguVDQ5o/",
+    "codice_post": "DgcZguVDQ5o"
+  },
+  "categorie": [
+    "cena",
+    "pranzo ufficio"
+  ],
+  "porzioni": 2,
+  "tempo_totale_min": 45,
+  "tempo_attivo_min": 15,
+  "difficolta": "facile",
+  "tipo_piatto": "piatto unico",
+  "tag": [
+    "vegano",
+    "vegetariano",
+    "senza glutine",
+    "senza lattosio",
+    "legumi",
+    "forno",
+    "friggitrice ad aria",
+    "si conserva",
+    "da portare al lavoro"
+  ],
+  "nutrizione_porzione": {
+    "kcal": 516,
+    "proteine_g": 22.3,
+    "carboidrati_g": 71.5,
+    "grassi_g": 16.7,
+    "fibre_g": 17.4
+  },
+  "ingredienti": [
+    {
+      "nome": "patata novella",
+      "quantita": 400,
+      "unita": "g",
+      "grammi": 400,
+      "reparto": "Frutta e verdura",
+      "gruppo": "Verdure arrosto",
+      "opzionale": false
+    },
+    {
+      "nome": "carota",
+      "quantita": 2,
+      "unita": "pz",
+      "grammi": 200,
+      "reparto": "Frutta e verdura",
+      "gruppo": "Verdure arrosto",
+      "opzionale": false
+    },
+    {
+      "nome": "olio extravergine d'oliva",
+      "quantita": 1,
+      "unita": "cucchiaino",
+      "grammi": 5,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Verdure arrosto",
+      "opzionale": false
+    },
+    {
+      "nome": "rosmarino",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Verdure arrosto",
+      "opzionale": false
+    },
+    {
+      "nome": "paprika dolce",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Verdure arrosto",
+      "opzionale": false
+    },
+    {
+      "nome": "sale",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Verdure arrosto",
+      "opzionale": false
+    },
+    {
+      "nome": "pepe",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Verdure arrosto",
+      "opzionale": false
+    },
+    {
+      "nome": "lenticchie lessate",
+      "quantita": 300,
+      "unita": "g",
+      "grammi": 300,
+      "reparto": "Legumi e conserve",
+      "gruppo": "Lenticchie",
+      "opzionale": false
+    },
+    {
+      "nome": "semi di zucca",
+      "quantita": 20,
+      "unita": "g",
+      "grammi": 20,
+      "reparto": "Altro",
+      "gruppo": "Lenticchie",
+      "opzionale": false
+    },
+    {
+      "nome": "tahina",
+      "quantita": 2,
+      "unita": "cucchiaio",
+      "grammi": 30,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Salsa",
+      "opzionale": false
+    },
+    {
+      "nome": "limone",
+      "quantita": 0.5,
+      "unita": "pz",
+      "grammi": 50,
+      "reparto": "Frutta e verdura",
+      "gruppo": "Salsa",
+      "opzionale": false
+    },
+    {
+      "nome": "acqua",
+      "quantita": 3,
+      "unita": "cucchiaio",
+      "grammi": null,
+      "reparto": "Altro",
+      "gruppo": "Salsa",
+      "opzionale": false
+    }
+  ],
+  "pranzo_ufficio": {
+    "porzioni": 4,
+    "ingredienti_base": [
+      {
+        "nome": "patata novella",
+        "quantita": 800,
+        "unita": "g",
+        "grammi": 800,
+        "reparto": "Frutta e verdura",
+        "gruppo": "Verdure arrosto",
+        "opzionale": false
+      },
+      {
+        "nome": "carota",
+        "quantita": 4,
+        "unita": "pz",
+        "grammi": 400,
+        "reparto": "Frutta e verdura",
+        "gruppo": "Verdure arrosto",
+        "opzionale": false
+      },
+      {
+        "nome": "olio extravergine d'oliva",
+        "quantita": 2,
+        "unita": "cucchiaino",
+        "grammi": 10,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": "Verdure arrosto",
+        "opzionale": false
+      },
+      {
+        "nome": "rosmarino",
+        "quantita": null,
+        "unita": "q.b.",
+        "grammi": null,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": "Verdure arrosto",
+        "opzionale": false
+      },
+      {
+        "nome": "paprika dolce",
+        "quantita": null,
+        "unita": "q.b.",
+        "grammi": null,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": "Verdure arrosto",
+        "opzionale": false
+      },
+      {
+        "nome": "sale",
+        "quantita": null,
+        "unita": "q.b.",
+        "grammi": null,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": "Verdure arrosto",
+        "opzionale": false
+      },
+      {
+        "nome": "pepe",
+        "quantita": null,
+        "unita": "q.b.",
+        "grammi": null,
+        "reparto": "Olio condimenti e spezie",
+        "gruppo": "Verdure arrosto",
+        "opzionale": false
+      },
+      {
+        "nome": "lenticchie lessate",
+        "quantita": 600,
+        "unita": "g",
+        "grammi": 600,
+        "reparto": "Legumi e conserve",
+        "gruppo": "Lenticchie",
+        "opzionale": false
+      },
+      {
+        "nome": "semi di zucca",
+        "quantita": 40,
+        "unita": "g",
+        "grammi": 40,
+        "reparto": "Altro",
+        "gruppo": "Lenticchie",
+        "opzionale": false
+      }
+    ],
+    "varianti": [
+      {
+        "nome": "Variante A – con salsa alla tahina e limone",
+        "porzioni": 2,
+        "giorni": [
+          "martedì",
+          "extra"
+        ],
+        "quando": "lunedì",
+        "istruzioni": "Prepara la salsa come nella ricetta (tahina, succo di limone e 2-3 cucchiai d'acqua tiepida) e dividila in 2 vasetti piccoli da versare dopo aver scaldato il piatto.",
+        "ingredienti_extra": [
+          {
+            "nome": "tahina",
+            "quantita": 2,
+            "unita": "cucchiaio",
+            "grammi": 30,
+            "reparto": "Olio condimenti e spezie",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "limone",
+            "quantita": 0.5,
+            "unita": "pz",
+            "grammi": 50,
+            "reparto": "Frutta e verdura",
+            "gruppo": null,
+            "opzionale": false
+          }
+        ],
+        "nutrizione_porzione": {
+          "kcal": 516,
+          "proteine_g": 22.3,
+          "carboidrati_g": 71.5,
+          "grassi_g": 16.7,
+          "fibre_g": 17.4
+        }
+      },
+      {
+        "nome": "Variante B – con yogurt alla paprika affumicata",
+        "porzioni": 1,
+        "giorni": [
+          "mercoledì"
+        ],
+        "quando": "lunedì",
+        "istruzioni": "Mescola yogurt, un pizzico di paprika affumicata, qualche goccia di limone (dal limone della variante A) e un pizzico di sale in un vasetto; aggiungilo freddo sopra il piatto caldo.",
+        "ingredienti_extra": [
+          {
+            "nome": "yogurt greco 0%",
+            "quantita": 100,
+            "unita": "g",
+            "grammi": 100,
+            "reparto": "Latticini e uova",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "paprika affumicata",
+            "quantita": null,
+            "unita": "q.b.",
+            "grammi": null,
+            "reparto": "Olio condimenti e spezie",
+            "gruppo": null,
+            "opzionale": false
+          }
+        ],
+        "nutrizione_porzione": {
+          "kcal": 480,
+          "proteine_g": 29.7,
+          "carboidrati_g": 71.7,
+          "grassi_g": 8.7,
+          "fibre_g": 15.9
+        }
+      },
+      {
+        "nome": "Variante C – con uovo sodo e spinacino",
+        "porzioni": 1,
+        "giorni": [
+          "giovedì"
+        ],
+        "quando": "lunedì",
+        "istruzioni": "Lunedì cuoci l'uovo sodo (pentolino sul fornello piccolo, 9 minuti dal bollore a fiamma media, poi in acqua fredda) e conservalo col guscio. Giovedì mattina metti lo spinacino in un sacchetto; in ufficio aggiungi spinacino e uovo a spicchi dopo aver scaldato il piatto.",
+        "ingredienti_extra": [
+          {
+            "nome": "uovo",
+            "quantita": 1,
+            "unita": "pz",
+            "grammi": 60,
+            "reparto": "Latticini e uova",
+            "gruppo": null,
+            "opzionale": false
+          },
+          {
+            "nome": "spinacino",
+            "quantita": 30,
+            "unita": "g",
+            "grammi": 30,
+            "reparto": "Frutta e verdura",
+            "gruppo": null,
+            "opzionale": false
+          }
+        ],
+        "nutrizione_porzione": {
+          "kcal": 507,
+          "proteine_g": 28.0,
+          "carboidrati_g": 68.8,
+          "grassi_g": 13.9,
+          "fibre_g": 16.6
+        }
+      }
+    ],
+    "conservazione_giorni": 3,
+    "riscaldamento": "microonde 800 W, 2 min, mescola a metà e altri 30-60 s; salse e semi aggiunti dopo"
+  }
+}

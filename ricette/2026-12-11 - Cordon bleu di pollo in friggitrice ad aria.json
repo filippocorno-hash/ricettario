@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "titolo": "Cordon bleu di pollo croccanti in friggitrice ad aria",
+  "file_md": "2026-12-11 - Cordon bleu di pollo in friggitrice ad aria.md",
+  "data_aggiunta": "2026-12-11",
+  "fonte": {
+    "tipo": "instagram",
+    "profilo": "giuseppe_healthy",
+    "url": "https://www.instagram.com/giuseppe_healthy/reel/DgxEK1BNTAL/",
+    "codice_post": "DgxEK1BNTAL"
+  },
+  "categorie": [
+    "pranzo",
+    "cena"
+  ],
+  "porzioni": 2,
+  "tempo_totale_min": 35,
+  "tempo_attivo_min": 20,
+  "difficolta": "facile",
+  "tipo_piatto": "secondo",
+  "tag": [
+    "carne bianca",
+    "friggitrice ad aria",
+    "forno"
+  ],
+  "nutrizione_porzione": {
+    "kcal": 396,
+    "proteine_g": 53.3,
+    "carboidrati_g": 24.3,
+    "grassi_g": 9.7,
+    "fibre_g": 0.8
+  },
+  "ingredienti": [
+    {
+      "nome": "petto di pollo",
+      "quantita": 320,
+      "unita": "g",
+      "grammi": 320,
+      "reparto": "Carne e pesce",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "fesa di tacchino",
+      "quantita": 60,
+      "unita": "g",
+      "grammi": 60,
+      "reparto": "Carne e pesce",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "formaggio a fette light",
+      "quantita": 50,
+      "unita": "g",
+      "grammi": 50,
+      "reparto": "Latticini e uova",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "sale",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "pepe",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "paprika dolce",
+      "quantita": null,
+      "unita": "q.b.",
+      "grammi": null,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": null,
+      "opzionale": false
+    },
+    {
+      "nome": "farina 00",
+      "quantita": 15,
+      "unita": "g",
+      "grammi": 15,
+      "reparto": "Pasta riso e cereali",
+      "gruppo": "Panatura",
+      "opzionale": false
+    },
+    {
+      "nome": "uovo",
+      "quantita": 1,
+      "unita": "pz",
+      "grammi": 50,
+      "reparto": "Latticini e uova",
+      "gruppo": "Panatura",
+      "opzionale": false
+    },
+    {
+      "nome": "cornflakes",
+      "quantita": 40,
+      "unita": "g",
+      "grammi": 40,
+      "reparto": "Pasta riso e cereali",
+      "gruppo": "Panatura",
+      "opzionale": false
+    },
+    {
+      "nome": "olio extravergine d'oliva",
+      "quantita": 1,
+      "unita": "cucchiaino",
+      "grammi": 5,
+      "reparto": "Olio condimenti e spezie",
+      "gruppo": "Panatura",
+      "opzionale": false
+    }
+  ],
+  "pranzo_ufficio": null
+}
